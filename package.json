@@ -1,0 +1,11 @@
+{
+  "name": "ddd-react-types",
+  "version": "1.0.0",
+  "description": "React Types made by DDD team",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts"
+    }
+  }
+}
